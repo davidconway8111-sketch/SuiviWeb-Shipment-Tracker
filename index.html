@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuiviWeb Shipment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>SuiviWeb Shipment Tracker</h1>
+
+        <div class="map" id="map">
+            <div class="pin" id="pin1" style="top:50px; left:50px;">Origin</div>
+            <div class="pin" id="pin2" style="top:50px; left:250px;">Warehouse</div>
+            <div class="pin" id="pin3" style="top:200px; left:250px;">In Transit</div>
+            <div class="pin" id="pin4" style="top:350px; left:400px;">Delivered</div>
+        </div>
+
+        <div class="controls">
+            <label for="speed">Animation Speed (ms): </label>
+            <input type="number" id="speed" value="1000">
+            <button id="startBtn">Start Animation</button>
+        </div>
+
+        <div class="footer">
+            <p>Track shipments at <a href="http://suiviweb.fr/" target="_blank">SuiviWeb.fr</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
